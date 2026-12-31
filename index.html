@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="SecurePass is a free, local-first password generator powered by the Web Crypto API.">
+  <title>SecurePass — Password Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+  <script src="src/main.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SecurePass home"><span class="brand-mark">S</span><span>Secure<span class="brand-accent">Pass</span></span></a>
+    <span class="local-badge"><span class="status-dot"></span> Generated locally</span>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <div class="eyebrow"><span>✳</span> YOUR DIGITAL SECURITY TOOLKIT</div>
+      <h1>Stronger passwords.<br><span>More peace of mind.</span></h1>
+      <p>Create a strong, unique password in seconds. Your password stays in this browser.</p>
+    </section>
+
+    <section class="generator-card" aria-labelledby="generator-title">
+      <div class="card-heading"><div><div class="section-kicker">PASSWORD GENERATOR</div><h2 id="generator-title">Create your password</h2></div><span class="lock-icon" aria-hidden="true">♙</span></div>
+      <div class="password-box">
+        <output id="password-output" aria-live="polite">Click generate to begin</output>
+        <button class="icon-button" id="copy-button" type="button" aria-label="Copy password" title="Copy password">▢</button>
+      </div>
+      <div class="strength-row"><div><span class="muted-label">STRENGTH</span><strong id="strength-label">—</strong></div><div class="strength-track"><span id="strength-fill"></span></div><span id="entropy-label" class="entropy">— bits</span></div>
+
+      <div class="options">
+        <div class="option-heading"><h3>Customize password</h3><span id="length-value">20 characters</span></div>
+        <label class="range-label" for="length-range"><span>Length</span><span>8 <span class="range-dash">—</span> 64</span></label>
+        <input id="length-range" type="range" min="8" max="64" value="20">
+        <div class="checks">
+          <label class="check-item"><input type="checkbox" id="uppercase" checked><span class="fake-check"></span><span><b>Uppercase</b><small>A–Z</small></span></label>
+          <label class="check-item"><input type="checkbox" id="lowercase" checked><span class="fake-check"></span><span><b>Lowercase</b><small>a–z</small></span></label>
+          <label class="check-item"><input type="checkbox" id="numbers" checked><span class="fake-check"></span><span><b>Numbers</b><small>0–9</small></span></label>
+          <label class="check-item"><input type="checkbox" id="symbols" checked><span class="fake-check"></span><span><b>Symbols</b><small>!@#$%</small></span></label>
+        </div>
+      </div>
+      <p id="message" class="message" role="status">Choose your options and generate a password.</p>
+      <button id="generate-button" class="generate-button" type="button"><span>✧</span> Generate password <span class="button-arrow">↗</span></button>
+      <div class="privacy-note"><span>◇</span> Your password is generated on your device. We never collect or store it.</div>
+    </section>
+
+    <section class="tips"><div class="tip-icon">✦</div><div><h3>A few smart security habits</h3><p>Use a different password for every account, turn on multi-factor authentication, and keep passwords in a trusted password manager.</p></div></section>
+  </main>
+  <footer><span>© 2026 SecurePass</span><span>Simple tools. Better security.</span></footer>
+</body>
+</html>
